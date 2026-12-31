@@ -1,3 +1,5 @@
+![DalamanWay engineering case study](../assets/dalamanway.svg)
+
 # DalamanWay — reliable travel booking
 
 [Live product](https://dalamanway.com/) · [Public code](https://github.com/Alisnmez/vip-transfer-dalaman)
