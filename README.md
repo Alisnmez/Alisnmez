@@ -12,7 +12,7 @@ I have around two years of commercial PHP backend experience and hands-on experi
 | Project | What I built | Focus |
 | --- | --- | --- |
 | [DalamanWay](https://dalamanway.com/) | Airport transfer booking platform | Java 21, Spring Boot, React, TypeScript, PostgreSQL, testing and CI/CD |
-| [ARDEVUM](https://ardevum.com/) | Multilingual digital agency website | React, TypeScript, Vite, email integration, responsive UI and deployment |
+| [ARDEVUM](https://ardevum.com/) | Multilingual digital agency website | Java/Spring Boot, PostgreSQL, React, TypeScript, email integration and deployment |
 | [FrontPact](https://frontpact.com/) | Interactive bilingual data-visualization web platform | Web product development, deployment, account verification and quality review |
 
 ### Technical case studies
@@ -20,6 +20,11 @@ I have around two years of commercial PHP backend experience and hands-on experi
 - [DalamanWay: booking reliability, database performance and test gates](case-studies/dalamanway.md) · [Public source repository](https://github.com/Alisnmez/vip-transfer-dalaman)
 - [ARDEVUM: multilingual frontend, contact workflow and release checks](case-studies/ardevum.md)
 - [FrontPact: interactive data visualization and product delivery](case-studies/frontpact.md)
+
+### Additional code samples
+
+- [Tarladan Sat](https://github.com/Alisnmez/tarladan_sat) — Laravel / React marketplace prototype and authentication API.
+- [E-commerce UI test automation](https://github.com/Alisnmez/trendyol-test-cypress) — historical Cypress / Cucumber practice project.
 
 ## Engineering experience
 
