@@ -23,7 +23,7 @@ I have around two years of commercial PHP development experience and build full-
   </tr>
   <tr>
     <td><a href="case-studies/ardevum.md"><img width="340" src="assets/portfolio-ardevum.svg" alt="ARDEVUM multilingual studio portfolio illustration"></a></td>
-    <td><strong>ARDEVUM — Digital agency web platform</strong><br><br>Spring Boot · React · TypeScript · PostgreSQL · Railway<br><br>Multilingual design, responsive interfaces, inquiry delivery and release quality.<br><br><a href="https://ardevum.com/">Live site</a> · <a href="case-studies/ardevum.md">Engineering case study</a></td>
+    <td><strong>ARDEVUM — Digital agency web platform</strong><br><br>Java 21 · Spring Boot · TypeScript · PostgreSQL · Railway<br><br>Multilingual design, responsive interfaces, inquiry delivery and release quality.<br><br><a href="https://ardevum.com/">Live site</a> · <a href="case-studies/ardevum.md">Engineering case study</a></td>
   </tr>
   <tr>
     <td><a href="case-studies/frontpact.md"><img width="340" src="assets/portfolio-frontpact.svg" alt="FrontPact global news and data visualization portfolio illustration"></a></td>
