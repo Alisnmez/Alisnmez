@@ -3,7 +3,7 @@
 [Live product](https://ardevum.com/)
 
 **Role:** Project owner and web developer, 2026–present.  
-**Stack:** React, TypeScript, Vite, Railway, Resend, Google Analytics 4 and Search Console.
+**Stack:** Java 21, Spring Boot, PostgreSQL, Flyway, React, TypeScript, Vite, Railway, Resend, Google Analytics 4 and Search Console.
 
 ## Problem and solution
 
@@ -14,13 +14,15 @@ Build a polished, multilingual site that communicates a service business clearly
 ```mermaid
 flowchart LR
     A[Visitor] --> B[Multilingual React interface]
-    B --> C[Contact workflow]
-    C --> D[Email delivery]
+    B --> C[Spring Boot application]
+    C --> D[(PostgreSQL)]
+    C --> F[Email delivery]
     B --> E[Analytics and search visibility]
 ```
 
 ## Engineering decisions and quality
 
+- Serve multilingual content and service categories through the application with versioned database migrations.
 - Keep the interface responsive across viewports and maintain consistent content across languages.
 - Address mobile interaction and performance issues without abandoning the design direction.
 - Validate enquiry-form behavior and email delivery as part of the end-to-end user journey.
