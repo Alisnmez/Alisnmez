@@ -1,29 +1,35 @@
-![FrontPact engineering case study](../assets/frontpact.svg)
+![FrontPact global news platform — portfolio illustration](../assets/portfolio-frontpact.svg)
 
-# FrontPact — interactive data-visualization web product
+# FrontPact — world news and interactive data visualization
 
-[Live product](https://frontpact.com/)
+[Live product](https://frontpact.com/) · [Portfolio overview](../README.md)
 
 **Role:** Project owner and web developer, 2026–present.
 
-## Product delivery
+## Product scope
 
-Built and deployed a bilingual web platform with interactive data visualization. The engineering work included account registration, email verification through Resend, quality review and deployment on Railway.
+FrontPact is a bilingual web product for following world news and making complex international information easier to explore visually. Its scope is global, not limited to individual countries or a single news story.
 
-## High-level web architecture
+## What I developed
+
+- An interactive presentation for browsing and understanding information.
+- Account registration and email verification through Resend.
+- Web deployment on Railway and a release-review process.
+- An AI-assisted workflow for reviewing source evidence, organising updates and checking the quality of the user experience.
+
+## High-level architecture
 
 ```mermaid
 flowchart LR
-    A[Visitor] --> B[Web interface]
-    B --> C[Application services]
-    C --> D[Account and email verification]
-    E[Automated checks] --> F[Release review]
+    A[Public news information] --> B[Evidence review]
+    B --> C[Web interface]
+    D[Visitor] --> C
+    C --> E[Account and email verification]
+    F[Quality checks] --> G[Release review]
 ```
 
-## Engineering focus
+## Engineering decisions
 
-- Define a consistent, accessible presentation for complex information across two languages.
-- Validate ordinary user flows, including account registration and email verification, before release.
-- Coordinate AI-assisted development, evidence review and test/release checks against defined requirements.
+I define requirements and update boundaries first, review the evidence and implementation, check ordinary user flows and review deployment results. The interface is designed to organise information in two languages without presenting uncertain information as established fact.
 
-This portfolio entry describes general web product delivery and quality practices only. It does not expose private source code, operational data, system internals or sensitive details. It also does not claim unverified usage metrics or test counts.
+This public engineering case study covers only general web architecture, content quality and product delivery. It does not expose private source code, personal data or sensitive operational details. No unverified readership, revenue or test metrics are claimed.
