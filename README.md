@@ -1,44 +1,54 @@
+<div align="center">
+
 ![Ali Sönmez — Full-stack software developer](assets/engineering-banner.svg)
 
-# Ali Sönmez
+**Full-stack Software Engineer · PHP · Java / Spring Boot · React / TypeScript**
 
-**Software Engineer | PHP · Java / Spring Boot · React / TypeScript**  
-Vilnius, Lithuania | MSc in Cyber Security Management (in progress)
+Vilnius, Lithuania · MSc in Cyber Security Management (in progress)
 
-I have around two years of commercial PHP backend experience and hands-on experience building and deploying full-stack web applications. I work on backend security, database performance and reliable delivery, and use AI coding agents within clearly defined requirements, coding standards and review processes.
+[LinkedIn](https://lt.linkedin.com/in/alisonmezz) · [DalamanWay](https://dalamanway.com/) · [ARDEVUM](https://ardevum.com/) · [FrontPact](https://frontpact.com/)
 
-## Selected projects
+</div>
 
-| Project | What I built | Focus |
-| --- | --- | --- |
-| [DalamanWay](https://dalamanway.com/) | Airport transfer booking platform | Java 21, Spring Boot, React, TypeScript, PostgreSQL, testing and CI/CD |
-| [ARDEVUM](https://ardevum.com/) | Multilingual digital agency website | Java/Spring Boot, PostgreSQL, React, TypeScript, email integration and deployment |
-| [FrontPact](https://frontpact.com/) | Interactive bilingual data-visualization web platform | Web product development, deployment, account verification and quality review |
+## About
 
-### Technical case studies
+I have around two years of commercial PHP development experience and build full-stack products from requirements to deployment. My focus is backend security, database performance, reliable APIs and automated testing.
 
-- [DalamanWay: booking reliability, database performance and test gates](case-studies/dalamanway.md) · [Public source repository](https://github.com/Alisnmez/vip-transfer-dalaman)
-- [ARDEVUM: multilingual frontend, contact workflow and release checks](case-studies/ardevum.md)
-- [FrontPact: interactive data visualization and product delivery](case-studies/frontpact.md)
+## Selected live projects
 
-### Additional code samples
+<table>
+  <tr>
+    <td width="43%"><a href="case-studies/dalamanway.md"><img width="340" src="assets/portfolio-dalamanway.svg" alt="DalamanWay booking workflow portfolio illustration"></a></td>
+    <td><strong>DalamanWay — Airport transfer booking</strong><br><br>Java 21 · Spring Boot · React · TypeScript · PostgreSQL<br><br>Reservation workflow, pricing, booking validation, duplicate-submission protection and admin tools.<br><br><a href="https://dalamanway.com/">Live site</a> · <a href="case-studies/dalamanway.md">Engineering case study</a> · <a href="https://github.com/Alisnmez/vip-transfer-dalaman">Source</a></td>
+  </tr>
+  <tr>
+    <td><a href="case-studies/ardevum.md"><img width="340" src="assets/portfolio-ardevum.svg" alt="ARDEVUM multilingual studio portfolio illustration"></a></td>
+    <td><strong>ARDEVUM — Digital agency web platform</strong><br><br>Spring Boot · React · TypeScript · PostgreSQL · Railway<br><br>Multilingual design, responsive interfaces, inquiry delivery and release quality.<br><br><a href="https://ardevum.com/">Live site</a> · <a href="case-studies/ardevum.md">Engineering case study</a></td>
+  </tr>
+  <tr>
+    <td><a href="case-studies/frontpact.md"><img width="340" src="assets/portfolio-frontpact.svg" alt="FrontPact global news and data visualization portfolio illustration"></a></td>
+    <td><strong>FrontPact — Global news and data visualization</strong><br><br>Bilingual web product · Railway · Resend<br><br>World news presented through an interactive interface, with account registration, email verification and evidence-based content review.<br><br><a href="https://frontpact.com/">Live site</a> · <a href="case-studies/frontpact.md">Engineering case study</a></td>
+  </tr>
+</table>
 
-- [Tarladan Sat](https://github.com/Alisnmez/tarladan_sat) — Laravel / React marketplace prototype and authentication API.
-- [E-commerce UI test automation](https://github.com/Alisnmez/trendyol-test-cypress) — historical Cypress / Cucumber practice project.
+## Engineering toolkit
 
-## Engineering experience
+| Backend | Frontend | Data &amp; security | Testing &amp; delivery |
+| --- | --- | --- | --- |
+| PHP, Java, Spring Boot, REST APIs | React, TypeScript, JavaScript, Vite | PostgreSQL, MySQL, SQL indexing, Redis, authentication, RBAC | JUnit 5, Mockito, Playwright, Cypress, GitHub Actions, Git, Railway, Docker fundamentals |
 
-- **Commercial backend development:** PHP, authentication, role-based authorization, data encryption, SQL indexing and Redis caching.
-- **Java full-stack development:** Spring Boot, Spring Security, JPA/Hibernate, REST APIs, PostgreSQL and Flyway; experience through an internship and a live independent booking project.
-- **Frontend:** React, TypeScript, JavaScript and Vite; multilingual, responsive interfaces.
-- **Quality and delivery:** JUnit 5, Mockito, Playwright, Cypress, GitHub Actions, Git, Railway and Docker fundamentals.
+## Engineering practices
 
-## How I work with AI
+- **Performance:** investigate N+1 queries, database access patterns and SQL indexes; compare actual behaviour before and after a change.
+- **Security:** authentication, authorization, input validation and careful handling of sensitive data.
+- **AI-assisted engineering:** use ChatGPT and Codex as role-based development, testing and review teammates; define scope, acceptance criteria and coding standards, review changes and test before release.
+- **Ownership:** analyse the root cause of a problem, develop a solution within project scope and take responsibility for the final technical decision.
 
-I use AI coding agents as a development tool, not as a substitute for technical judgment. I define the problem, acceptance criteria and scope; separate implementation and review tasks; inspect the code and tests; and make the release decision. If a change causes a problem, I investigate its root cause before deciding on a fix.
+Commercial experience is primarily PHP; Java/Spring Boot experience comes from an internship and independent products.
 
-I value clear code, appropriate boundaries, reliable database access and evidence-based improvements. I am interested in backend, full-stack and product engineering roles where I can keep learning and contribute to real software systems.
+## Additional code samples
 
-[LinkedIn](https://lt.linkedin.com/in/alisonmezz) · [GitHub](https://github.com/Alisnmez)
+- [Tarladan Sat](https://github.com/Alisnmez/tarladan_sat) — Laravel, Sanctum and React/TypeScript marketplace prototype.
+- [E-commerce UI test automation](https://github.com/Alisnmez/trendyol-test-cypress) — Cypress and Cucumber practice project.
 
-*These are independent portfolio projects. Private source code, credentials, customer records and operational data are not included in this repository.*
+The selected projects are independent work. The project cards are illustrative; each case study contains the documented engineering approach and relevant evidence. Private source code, credentials, customer records and operational data are not published here.
