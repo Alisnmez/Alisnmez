@@ -1,3 +1,5 @@
+![ARDEVUM engineering case study](../assets/ardevum.svg)
+
 # ARDEVUM — multilingual digital agency website
 
 [Live product](https://ardevum.com/)
