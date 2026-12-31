@@ -5,7 +5,7 @@
 [Live product](https://ardevum.com/)
 
 **Role:** Project owner and web developer, 2026–present.  
-**Stack:** Java 21, Spring Boot, PostgreSQL, Flyway, React, TypeScript, Vite, Railway, Resend, Google Analytics 4 and Search Console.
+**Stack:** Java 21, Spring Boot, PostgreSQL, Flyway, TypeScript, Railway, Resend, Google Analytics 4 and Search Console.
 
 ## Problem and solution
 
@@ -15,7 +15,7 @@ Build a polished, multilingual site that communicates a service business clearly
 
 ```mermaid
 flowchart LR
-    A[Visitor] --> B[Multilingual React interface]
+    A[Visitor] --> B[Multilingual TypeScript interface]
     B --> C[Spring Boot application]
     C --> D[(PostgreSQL)]
     C --> F[Email delivery]
