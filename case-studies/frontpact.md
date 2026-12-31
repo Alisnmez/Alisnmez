@@ -1,3 +1,5 @@
+![FrontPact engineering case study](../assets/frontpact.svg)
+
 # FrontPact — interactive data-visualization web product
 
 [Live product](https://frontpact.com/)
